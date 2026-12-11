@@ -1,8 +1,8 @@
 # Three Stars, Still Renewing
 
 [![make.fun bounty](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
-[![rank](https://make.fun/badge/banggipalok-coder/dog-yelp-renewing/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
-[![reward](https://make.fun/badge/banggipalok-coder/dog-yelp-renewing/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/banggipalok-coder/dog-yelp-renewing/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/leaderboard)
+[![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/banggipalok-coder/dog-yelp-renewing/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
 A one-line Yelp-style review of living with his human, written from the
 dog's point of view: a 3-star rating, the specific household complaints
